@@ -70,13 +70,13 @@ SOC & Threat Detection
 
 ## 📈 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=V3nom_Byt3&show_icons=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=V3nomByt3&show_icons=true)
 
 ---
 
 ## 🌍 Connect
 
-- GitHub: https://github.com/V3nom_Byt3
+- GitHub: https://github.com/V3nomByt3 
 - Email: vnombyt@gmail.com
 
 ---
